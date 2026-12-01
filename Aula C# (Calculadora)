@@ -1,0 +1,54 @@
+using System;
+					
+public class Program
+{
+	public static void Main()
+	{
+		Console.WriteLine();
+	
+		{// DECLARAÇÃO DE VARIÁVEIS
+        double numero1;
+        double numero2;
+        string operador;
+        double resultado;
+
+        // COLETA DE VARIÁVEIS
+        Console.WriteLine("INSIRA O PRIMEIRO NÚMERO");
+        numero1 = Convert.ToDouble(Console.ReadLine());
+        Console.WriteLine("INSIRA O OPERADOR (+, -, *, /)");
+        operador = Console.ReadLine();
+        Console.WriteLine("INSIRA O SEGUNDO NÚMERO");
+        numero2 = Convert.ToDouble(Console.ReadLine());
+
+        // EXIBIÇÃO E TRATAMENTO DE DADOS
+        if (operador == "+")
+        {
+            resultado = numero1 + numero2;
+            Console.WriteLine("RESULTADO: " + resultado);
+        }
+        else if (operador == "-")
+        {
+            resultado = numero1 - numero2;
+            Console.WriteLine("RESULTADO: " + resultado);
+        }
+        else if (operador == "*")
+        {
+            resultado = numero1 * numero2;
+            Console.WriteLine("RESULTADO: " + resultado);
+        }
+        else if (operador == "/")
+        {
+            if (numero2 == 0)
+            {
+                Console.WriteLine("ERRO: DIVISÃO POR ZERO");
+            }
+            else
+            {
+                resultado = numero1 / numero2;
+                Console.WriteLine("RESULTADO: " + resultado);
+            }
+        }
+        else
+        {
+            Console.WriteLine("OPERADOR INVÁLIDO");
+        }}}}
