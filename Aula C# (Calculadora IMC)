@@ -1,0 +1,43 @@
+using System;
+                    
+public class Program
+{
+    public static void Main()
+    {
+        Console.WriteLine("Hello World");
+    
+// DECLARAÇÃO DE VARIÁVEIS
+        string nome;
+        double peso;
+        double altura;
+        double imc;
+
+        // COLETA DE VARIÁVEIS
+        Console.WriteLine("INSIRA O NOME");
+        nome = Console.ReadLine();
+        Console.WriteLine("INSIRA O PESO (EM KG)");
+        peso = Convert.ToDouble(Console.ReadLine());
+        Console.WriteLine("INSIRA A ALTURA (EM METROS)");
+        altura = Convert.ToDouble(Console.ReadLine());
+
+        // EXIBIÇÃO E TRATAMENTO DE DADOS
+        imc = peso / (altura * altura);
+        Console.WriteLine("OLÁ " + nome);
+        Console.WriteLine("SEU IMC É: " + Math.Round(imc, 2));
+
+        if (imc < 18.5)
+        {
+            Console.WriteLine("ABAIXO DO PESO");
+        }
+        else if (imc < 25)
+        {
+            Console.WriteLine("PESO NORMAL");
+        }
+        else if (imc < 30)
+        {
+            Console.WriteLine("SOBREPESO");
+        }
+        else
+        {
+            Console.WriteLine("OBESIDADE");
+        }}}
